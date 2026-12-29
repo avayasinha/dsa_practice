@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
+
+## Uncategorized
+- [Find the Index of the First Occurrence in a String](./LeetCode/Easy/Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String) - *Easy*
