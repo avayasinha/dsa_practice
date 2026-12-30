@@ -11,6 +11,7 @@ All solved problems organized by pattern/category.
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
 
 ## Uncategorized
+- [Add to Array-Form of Integer](./LeetCode/Easy/Add%20to%20Array-Form%20of%20Integer) - *Easy*
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
 - [Valid Anagram](./LeetCode/Easy/Valid%20Anagram) - *Easy*
 - [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) - *Easy*
