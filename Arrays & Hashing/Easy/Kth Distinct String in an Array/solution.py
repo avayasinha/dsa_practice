@@ -1,12 +1,15 @@
 class Solution(object):
     def kthDistinct(self, arr, k):
-        l1=[]
-        for i in arr:
-            if arr.count(i)==1:
-                l1.append(i)
-        if len(l1)<k:
-            return ""
-        else:
-            return l1[k-1]
+        counts = {}
+        for s in arr:
+            counts[s] = counts.get(s, 0) + 1
+
+        for s in arr:
+            if counts[s] == 1:
+                k -= 1
+                if k == 0:
+                    return s
+
+        return ""
 
         
