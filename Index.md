@@ -11,6 +11,7 @@ All solved problems organized by pattern/category.
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
 
 ## Uncategorized
+- [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) - *Easy*
 - [Pow(x, n)](./LeetCode/Medium/Powx%20n) - *Medium*
 - [Add to Array-Form of Integer](./LeetCode/Easy/Add%20to%20Array-Form%20of%20Integer) - *Easy*
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
