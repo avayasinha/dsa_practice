@@ -7,8 +7,8 @@
 | **Language** | python |
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/kth-distinct-string-in-an-array/) |
-| **Runtime** | 264 ms |
-| **Memory** | 12.3 MB |
+| **Runtime** | 3 ms |
+| **Memory** | 12.5 MB |
 
 ## Problem Description
 
