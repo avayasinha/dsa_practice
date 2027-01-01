@@ -8,6 +8,7 @@ All solved problems organized by pattern/category.
 - [Two Sum](./LeetCode/Easy/Two%20Sum) - *Easy*
 
 ## Two Pointers
+- [Reverse Vowels of a String](./LeetCode/Easy/Reverse%20Vowels%20of%20a%20String) - *Easy*
 - [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) - *Easy*
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
