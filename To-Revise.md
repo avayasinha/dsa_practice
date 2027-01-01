@@ -6,3 +6,4 @@ Check these off as you review them!
 - [ ] **Valid Palindrome** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Valid%20Palindrome)
 - [ ] **Valid Anagram** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Valid%20Anagram)
 - [ ] **Kth Distinct String in an Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array)
+- [ ] **Reverse String** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Reverse%20String)
